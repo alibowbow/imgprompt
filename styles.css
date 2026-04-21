@@ -772,14 +772,6 @@ td small { color: var(--muted); }
   line-height: 1.75;
   font-size: 17px;
 }
-.negative-box {
-  padding: 15px 16px;
-  border-radius: 16px;
-  background: color-mix(in srgb, var(--red) 8%, var(--panel-solid));
-  border: 1px solid color-mix(in srgb, var(--red) 18%, var(--line));
-}
-.negative-box strong { color: var(--red); }
-.negative-box p { margin: 7px 0 0; color: var(--muted); line-height: 1.55; }
 .tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .modal-actions { display: flex; gap: 10px; margin-top: 24px; }
 

@@ -52,7 +52,6 @@ const els = {
   modalMeta: $("#modalMeta"),
   modalTitle: $("#modalTitle"),
   modalPrompt: $("#modalPrompt"),
-  modalNegative: $("#modalNegative"),
   modalTags: $("#modalTags"),
   copyModalPrompt: $("#copyModalPrompt"),
   modalBookmark: $("#modalBookmark"),
@@ -80,7 +79,7 @@ function getCategoryCount(category) {
 }
 
 function formatPromptForCopy(prompt) {
-  return `${prompt.prompt}\n\n비율: ${prompt.ratio}\n스타일: ${prompt.style}\n제외 요소: ${prompt.negative}`;
+  return `${prompt.prompt}\n\n비율: ${prompt.ratio}\n스타일: ${prompt.style}`;
 }
 
 function saveBookmarks() {
@@ -147,7 +146,6 @@ function getFilteredPrompts() {
         prompt.level,
         prompt.ratio,
         prompt.prompt,
-        prompt.negative,
         prompt.tags.join(" "),
       ].join(" "));
       return haystack.includes(q);
@@ -323,7 +321,6 @@ function openPrompt(id) {
     .join("");
   els.modalTitle.textContent = prompt.title;
   els.modalPrompt.textContent = prompt.prompt;
-  els.modalNegative.textContent = prompt.negative;
   els.modalTags.innerHTML = prompt.tags.map((tag) => `<button class="tag" data-topic="${escapeHtml(tag)}" type="button">${escapeHtml(tag)}</button>`).join("");
   els.modalBookmark.textContent = isSaved ? "북마크 해제" : "북마크";
   els.modal.showModal();

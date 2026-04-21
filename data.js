@@ -131,7 +131,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "창가의 부드러운 자연광, 담백한 표정의 인물 클로즈업, 얕은 심도, 깨끗한 피부 톤, 현실적인 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "자연광",
         "얼굴",
@@ -158,7 +158,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "검은 배경 앞 흑백 인물 프로필, 옆얼굴 실루엣, 강한 명암, 고요한 분위기, 필름 사진 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "감성",
         "흑백",
@@ -185,7 +185,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "비 내리는 밤거리, 우산을 든 인물, 젖은 아스팔트 반사광, 네온 조명, 영화 장면 같은 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "오는",
         "거리의",
@@ -212,7 +212,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "9:16",
       "prompt": "밝은 사무실에서 미소 짓는 창업자 인물사진, 신뢰감 있는 표정, 고급스러운 기업 프로필",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "따뜻한",
         "미소의",
@@ -240,7 +240,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "파스텔 꽃들 사이에 선 인물, 부드러운 역광, 투명한 피부 표현, 로맨틱 패션 화보",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "몽환적인",
         "화보",
@@ -266,7 +266,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "반투명 홀로그램 빛이 얼굴에 비치는 미래형 인물 초상, 보라색과 파란색 네온, 세련된 SF 감성",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미래형",
         "사이버",
@@ -294,7 +294,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "1970년대 잡지 커버 같은 인물사진, 따뜻한 필름 그레인, 클래식 의상, 우아한 포즈",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "빈티지",
         "잡지",
@@ -322,7 +322,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "어두운 배경, 땀방울이 보이는 운동선수 얼굴, 측면 조명, 결의에 찬 눈빛, 고대비 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "강렬한",
         "스포츠",
@@ -350,7 +350,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "밝은 회색 배경, 단정한 정면 인물사진, 자연스러운 표정, 깔끔한 조명, 과장 없는 현실감",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미니멀",
         "증명사진",
@@ -378,7 +378,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "고대 왕국의 왕관을 쓴 인물 초상, 정교한 의상, 황금빛 조명, 웅장한 회화 스타일",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "판타지",
         "왕국",
@@ -406,7 +406,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "새벽 안개가 깔린 잔잔한 호수, 먼 산의 실루엣, 차가운 파란빛, 조용하고 깊은 자연 풍경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "안개",
         "새벽",
@@ -433,7 +433,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "노을이 물드는 바다 절벽, 파도와 갈매기, 오렌지와 보라색 하늘, 넓은 광각 풍경사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "노을빛",
         "바다",
@@ -461,7 +461,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "햇살이 나뭇잎 사이로 떨어지는 초록 숲길, 촉촉한 흙길, 맑고 상쾌한 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "초록",
         "오솔길",
@@ -488,7 +488,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "하얀 눈으로 덮인 산장과 소나무 숲, 따뜻한 창문 불빛, 겨울 동화 같은 풍경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "덮인",
         "산장",
@@ -515,7 +515,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "끝없는 사막 모래언덕, 은하수가 선명한 밤하늘, 작은 캠프 불빛, 장엄한 풍경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "사막의",
         "별빛",
@@ -542,7 +542,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "울창한 정글 속 숨겨진 폭포, 물안개와 초록 이끼, 신비로운 탐험 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "비밀의",
         "폭포",
@@ -570,7 +570,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "벚꽃이 흩날리는 강변 산책길, 연분홍 하늘, 부드러운 햇살, 따뜻한 봄 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "벚꽃",
         "강변",
@@ -597,7 +597,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "붉고 노란 단풍나무가 이어진 산책로, 낙엽이 깔린 길, 따뜻한 오후 햇빛",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "가을",
         "단풍",
@@ -625,7 +625,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "검은 화산암 해안과 푸른 바다, 거친 파도, 강렬한 구름, 자연 다큐멘터리 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "화산섬",
         "해안",
@@ -652,7 +652,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "보랏빛 라벤더 들판 위 은은한 달빛, 멀리 작은 집, 몽환적이고 평화로운 야경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "달빛",
         "아래",
@@ -680,7 +680,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "비 내린 네온 골목, 젖은 바닥 반사, 간판 불빛, 사람들의 실루엣, 미래 도시 영화 장면",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "사이버펑크",
         "골목",
@@ -706,7 +706,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "높은 빌딩 루프탑에서 바라본 서울 야경, 한강의 빛, 도시의 깊이감, 선명한 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "서울",
         "야경",
@@ -732,7 +732,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "깨끗한 콘크리트 건물 외관, 기하학적 창문, 넓은 하늘, 미니멀 건축 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미니멀",
         "콘크리트",
@@ -758,7 +758,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "9:16",
       "prompt": "돌바닥이 이어진 유럽 골목, 따뜻한 가로등, 작은 카페와 꽃 화분, 여행 사진 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "오래된",
         "유럽",
@@ -785,7 +785,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "하늘 위에 떠 있는 미래 도시, 유리 타워와 공중 다리, 구름 사이 햇살, 웅장한 SF 풍경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미래형",
         "공중",
@@ -811,7 +811,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "고급스러운 대형 오피스 로비, 대리석 바닥, 높은 천장, 부드러운 조명, 현대 건축",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "비즈니스",
         "오피스",
@@ -838,7 +838,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "밤 지하철 플랫폼, 들어오는 열차의 빛, 기다리는 사람들, 도시적이고 사실적인 장면",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "지하철",
         "플랫폼의",
@@ -865,7 +865,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "조용한 골목의 작은 서점 외관, 따뜻한 불빛, 책 진열대, 감성적인 도시 스냅",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "작은",
         "서점",
@@ -892,7 +892,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "거대한 유리 돔 박물관 내부, 자연광이 쏟아지는 넓은 공간, 세련된 건축 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "유리",
         "박물관",
@@ -918,7 +918,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "비 오는 도쿄 횡단보도, 우산을 든 군중, 네온 간판, 빠른 셔터의 도시 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "오는",
         "도쿄",
@@ -944,7 +944,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "나무 테이블과 따뜻한 조명이 있는 빈티지 카페, 식물 장식, 조용한 오후 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "빈티지",
         "카페",
@@ -971,7 +971,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "화이트와 베이지 톤의 미니멀 거실, 낮은 소파, 큰 창문, 부드러운 햇살, 정돈된 공간",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미니멀",
         "거실",
@@ -998,7 +998,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "깔끔한 책상 위 노트북과 커피, 작은 식물, 은은한 스탠드 조명, 생산적인 작업 공간",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "작업",
         "집중",
@@ -1026,7 +1026,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "따뜻한 패브릭과 원목 가구가 있는 북유럽 침실, 깨끗한 침구, 포근한 아침빛",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "북유럽",
         "침실",
@@ -1053,7 +1053,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "고급 호텔 스위트룸, 큰 창밖 야경, 대리석 욕실, 은은한 간접 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "럭셔리",
         "호텔",
@@ -1081,7 +1081,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "초록 식물로 가득한 홈오피스, 원목 책상, 자연광, 차분하고 건강한 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "식물이",
         "많은",
@@ -1109,7 +1109,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "바이닐 레코드와 스피커가 있는 작은 방, 따뜻한 노란 조명, 레트로 감성",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "감성",
         "레코드",
@@ -1136,7 +1136,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "9:16",
       "prompt": "넓은 아일랜드 식탁과 매트한 수납장이 있는 모던 주방, 깨끗한 조명, 잡지 화보 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "모던",
         "주방",
@@ -1163,7 +1163,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "경사진 천장의 다락방 스튜디오, 그림 도구와 책, 따뜻한 창문 빛, 아늑한 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "작은",
         "다락방",
@@ -1191,7 +1191,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "낮은 탁자와 다다미가 있는 조용한 차실, 종이문 사이 햇빛, 고요한 동양적 미감",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스타일",
         "차실",
@@ -1218,7 +1218,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "검은 돌 위에 놓인 럭셔리 손목시계, 금속 반사광, 어두운 배경, 고급 광고 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "럭셔리",
         "손목시계",
@@ -1245,7 +1245,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "투명한 물방울 위 스킨케어 병, 깨끗한 흰 배경, 부드러운 그림자, 프리미엄 뷰티 광고",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스킨케어",
         "제품컷",
@@ -1271,7 +1271,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "크래프트 종이 커피 패키지와 원두, 따뜻한 햇살, 감성적인 브랜드 제품 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "커피",
         "브랜드",
@@ -1299,7 +1299,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "무광 이어폰이 공중에 떠 있는 제품 광고, 파란빛 배경, 미래적이고 깨끗한 렌더",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "테크",
         "이어폰",
@@ -1326,7 +1326,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "유리 향수병과 꽃잎, 물결 반사, 은은한 핑크 조명, 고급 향수 광고",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "향수",
         "보틀",
@@ -1354,7 +1354,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "컬러풀한 스니커즈가 역동적으로 놓인 장면, 먼지 입자, 스포츠 광고 스타일",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스니커즈",
         "히어로",
@@ -1381,7 +1381,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "고급 초콜릿 박스와 리본, 어두운 우드 테이블, 따뜻한 조명, 선물용 광고 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "프리미엄",
         "초콜릿",
@@ -1409,7 +1409,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "얇은 노트북을 정면에서 보여주는 미니멀 제품 광고, 넓은 여백, 세련된 빛",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "노트북",
         "미니멀",
@@ -1436,7 +1436,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "9:16",
       "prompt": "얼음과 물방울이 맺힌 캔 음료, 파란 수영장 배경, 시원한 여름 광고 컷",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "음료",
         "여름",
@@ -1463,7 +1463,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "파우더, 립스틱, 브러시가 정돈된 플랫레이, 크림색 배경, 우아한 뷰티 무드",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "화장품",
         "플랫레이",
@@ -1490,7 +1490,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "육즙이 보이는 수제 버거 클로즈업, 녹은 치즈, 바삭한 감자튀김, 따뜻한 레스토랑 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "수제",
         "버거",
@@ -1517,7 +1517,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "정갈한 한식 한상차림, 따뜻한 나무 식탁, 김이 나는 밥, 자연광 음식 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "한식",
         "정갈한",
@@ -1545,7 +1545,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "말차 케이크와 라떼가 놓인 디저트 세트, 연두색 포인트, 깨끗한 카페 테이블",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "말차",
         "디저트",
@@ -1573,7 +1573,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "신선한 토마토와 올리브가 담긴 지중해 샐러드, 밝은 햇살, 건강한 음식 화보",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "지중해",
         "샐러드",
@@ -1600,7 +1600,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "메이플 시럽이 흐르는 프렌치 토스트, 베리와 크림, 여유로운 브런치 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "프렌치",
         "토스트",
@@ -1628,7 +1628,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "뜨거운 라멘 그릇에서 김이 오르는 장면, 반숙 계란과 차슈, 어두운 이자카야 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "김이",
         "나는",
@@ -1656,7 +1656,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "흰 접시에 담긴 고급 코스 요리, 섬세한 소스 장식, 미니멀 레스토랑 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "고급",
         "코스",
@@ -1684,7 +1684,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "9:16",
       "prompt": "화덕에서 갓 나온 피자, 녹은 치즈와 바질, 따뜻한 불빛, 생생한 음식 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "피자",
         "화덕",
@@ -1712,7 +1712,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "컬러풀한 과일 타르트와 유리 접시, 부드러운 자연광, 산뜻한 디저트 광고",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "과일",
         "타르트",
@@ -1739,7 +1739,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "얼음이 가득한 아이스 커피, 투명 컵의 결로, 밝은 창가, 시원한 여름 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "아이스",
         "커피",
@@ -1767,7 +1767,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "초록 잔디 위에서 웃는 웰시코기, 밝은 햇살, 선명한 털 표현, 행복한 반려견 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "웃는",
         "웰시코기",
@@ -1794,7 +1794,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "창가에 앉은 고양이, 따뜻한 오후 빛, 부드러운 털, 조용하고 사랑스러운 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "창가의",
         "고양이",
@@ -1821,7 +1821,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "하얀 눈밭 위 주황빛 여우, 차가운 파란 배경, 또렷한 눈빛, 자연 다큐 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "눈밭의",
         "여우",
@@ -1848,7 +1848,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "투명한 물속을 헤엄치는 금붕어, 부드러운 물결, 붉은 비늘, 깨끗한 수중 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "물속",
         "금붕어",
@@ -1875,7 +1875,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "대나무 숲에서 노는 아기 판다 클로즈업, 귀여운 표정, 부드러운 자연광",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "아기",
         "판다",
@@ -1903,7 +1903,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "넓은 초원에서 달리는 갈색 말, 먼지와 바람, 역동적인 야외 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "달리는",
         "초원",
@@ -1930,7 +1930,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "9:16",
       "prompt": "화려한 깃털의 앵무새, 짙은 초록 배경, 선명한 색감, 열대 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "앵무새",
         "컬러",
@@ -1958,7 +1958,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "깊은 바다 속 거대한 고래와 작은 잠수부, 푸른 수중 빛, 장엄한 스케일",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "고래와",
         "잠수부",
@@ -1985,7 +1985,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "꽃밭에 앉은 작은 토끼, 부드러운 수채화 느낌, 그림책 같은 따뜻한 장면",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "토끼",
         "동화",
@@ -2013,7 +2013,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "노을 지는 사막 능선 위 낙타 실루엣, 금빛 하늘, 여행 포스터 같은 장면",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "사막의",
         "낙타",
@@ -2041,7 +2041,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "구름 위에 떠 있는 하늘섬 왕국, 폭포와 성, 황금빛 햇살, 웅장한 판타지 풍경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "하늘섬",
         "왕국",
@@ -2067,7 +2067,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "거대한 우주 정거장 내부 창문 밖 푸른 행성, 차가운 금속과 부드러운 별빛",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "우주",
         "정거장",
@@ -2094,7 +2094,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "수천 권의 책과 떠다니는 빛 구슬이 있는 마법 도서관, 신비롭고 따뜻한 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "마법사의",
         "도서관",
@@ -2120,7 +2120,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "거대한 용이 협곡 위를 날아오르는 장면, 붉은 석양, 판타지 영화 포스터",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "용이",
         "지키는",
@@ -2147,7 +2147,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "네온 갑옷을 입은 사이버 사무라이, 어두운 도시 배경, 날카로운 빛, 미래 액션",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "사이버",
         "사무라이",
@@ -2173,7 +2173,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "달 표면의 유리 돔 정원, 지구가 보이는 하늘, 식물과 우주 장비의 대비",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "기지",
         "정원",
@@ -2199,7 +2199,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "심해 속 빛나는 외계 도시, 투명한 생명체와 푸른 빛, 신비로운 SF 세계관",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "심해",
         "외계",
@@ -2226,7 +2226,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "이끼 낀 숲속에 빛나는 마법의 문, 안개와 반딧불, 모험의 시작 같은 장면",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "마법",
         "판타지",
@@ -2251,7 +2251,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "낡은 로봇과 작은 아이가 황금빛 들판을 걷는 장면, 따뜻한 SF 감성",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "로봇과",
         "어린아이",
@@ -2277,7 +2277,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "장인이 작은 별을 만드는 판타지 공방, 유리병과 빛 입자, 동화 같은 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "별을",
         "만드는",
@@ -2304,7 +2304,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "큰 눈의 귀여운 3D 캐릭터 피규어, 매끈한 재질, 작은 받침대, 스튜디오 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "피규어",
         "스타일",
@@ -2330,7 +2330,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "아기자기한 판타지 게임 마을, 둥근 지붕과 작은 광장, 밝고 선명한 3D 스타일",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "게임",
         "배경",
@@ -2357,7 +2357,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "파란 여름 하늘 아래 교복 소녀의 뒷모습, 흰 구름, 청량한 애니메이션 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "애니",
         "여름",
@@ -2383,7 +2383,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "로우폴리 스타일의 초록 숲과 작은 오두막, 단순한 형태, 귀여운 게임 아트",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "로우폴리",
         "애니메이션",
@@ -2408,7 +2408,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "둥근 몸의 귀여운 로봇 마스코트, 반짝이는 눈, 흰 배경, 3D 브랜드 캐릭터",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "귀여운",
         "로봇",
@@ -2435,7 +2435,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "클레이 애니메이션 느낌의 작은 카페, 둥근 테이블과 컵, 따뜻하고 손맛 있는 스타일",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "클레이",
         "애니",
@@ -2461,7 +2461,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "작고 귀여운 판타지 몬스터, 부드러운 털과 큰 눈, 3D 캐릭터 컨셉",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "판타지",
         "몬스터",
@@ -2488,7 +2488,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "따뜻한 거실에서 웃는 가족 캐릭터들, 부드러운 3D 애니메이션 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "픽사풍",
         "가족",
@@ -2515,7 +2515,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "아이소메트릭 3D 미니 도시, 작은 자동차와 사람, 깨끗한 색감, 앱 일러스트 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "아이소메트릭",
         "도시",
@@ -2541,7 +2541,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "작은 키의 치비 마법사 캐릭터, 별 모양 지팡이, 파스텔 색감, 귀여운 3D 렌더",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "치비",
         "마법사",
@@ -2567,7 +2567,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "부드러운 수채화로 그린 꽃 정원, 연한 분홍과 초록, 종이 질감, 따뜻한 봄 그림",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "수채화",
         "정원",
@@ -2593,7 +2593,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "1960년대 레트로 여행 포스터 스타일, 산과 기차, 굵은 색면, 빈티지 타이포 없는 구성",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "레트로",
         "여행",
@@ -2620,7 +2620,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "그림책 느낌의 숲속 작은 집, 굴뚝 연기, 둥근 나무, 포근하고 친절한 일러스트",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "동화책",
         "숲속",
@@ -2646,7 +2646,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "디지털 컨셉아트 스타일의 미래 도시, 푸른 네온과 거대한 빌딩, 세밀한 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미래",
         "도시",
@@ -2673,7 +2673,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "검은 잉크 선으로 그린 도시 골목, 간결한 라인, 흰 여백, 세련된 스케치",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "잉크",
         "라인",
@@ -2700,7 +2700,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "파스텔 색감의 작은 우주선과 행성, 귀여운 별들, 부드러운 어린이 일러스트",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "파스텔",
         "우주",
@@ -2727,7 +2727,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "한복을 입은 인물과 달빛 궁궐, 한국 전통 문양, 판타지 일러스트 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "한국",
         "전통",
@@ -2754,7 +2754,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "밤하늘을 헤엄치는 커다란 고래, 별빛과 구름, 몽환적인 디지털 페인팅",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "몽환적",
         "고래",
@@ -2781,7 +2781,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "잡지 칼럼에 어울리는 편집 삽화, 간단한 사람과 오브젝트, 차분한 색감",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "편집",
         "삽화",
@@ -2807,7 +2807,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "추상적인 인물 실루엣과 붉은 빛, 음악 앨범 커버 같은 강렬한 디지털아트",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "강렬한",
         "앨범",
@@ -2834,7 +2834,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "도시 골목에서 촬영한 스트리트 패션 룩북, 오버핏 재킷, 자연스러운 포즈, 필름 감성",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스트리트",
         "룩북",
@@ -2860,7 +2860,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "베이지 톤의 미니멀 럭셔리 의상, 깨끗한 스튜디오, 우아한 포즈, 패션 화보",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미니멀",
         "럭셔리",
@@ -2887,7 +2887,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "비 오는 거리에서 롱코트를 입은 인물, 젖은 도로 반사, 차분한 도시 패션",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "오는",
         "코트",
@@ -2914,7 +2914,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "역동적인 포즈의 스포츠웨어 모델, 강한 측면 조명, 에너지 있는 광고 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스포츠웨어",
         "광고",
@@ -2941,7 +2941,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "현대적으로 재해석한 한복 패션, 고궁 배경, 부드러운 자연광, 우아한 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "한복",
         "현대",
@@ -2968,7 +2968,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "햇살 가득한 리조트에서 린넨 셔츠와 선글라스, 밝고 여유로운 패션 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "여름",
         "리조트룩",
@@ -2995,7 +2995,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "검은 테크웨어 의상과 기능성 가방, 네온 도시 배경, 미래적인 스트리트 무드",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "테크웨어",
         "스타일",
@@ -3021,7 +3021,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "낡은 벽 앞 빈티지 데님 스타일, 따뜻한 필름 색감, 자연스러운 잡지 화보",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "빈티지",
         "데님",
@@ -3048,7 +3048,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "강렬한 컬러 드레스와 큰 그림자, 스튜디오 하이패션 사진, 독특한 포즈",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "드레스",
         "하이패션",
@@ -3075,7 +3075,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "손목시계와 반지가 보이는 패션 디테일 컷, 부드러운 피부 톤, 고급스러운 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "액세서리",
         "디테일",
@@ -3102,7 +3102,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "창가 테이블의 커피와 노트, 부드러운 아침 햇살, 여유로운 라이프스타일 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "아침",
         "커피",
@@ -3130,7 +3130,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "소파에 앉아 책을 읽는 장면, 담요와 따뜻한 조명, 조용하고 편안한 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "주말",
         "독서",
@@ -3158,7 +3158,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "밝은 거실에서 요가 매트를 펼친 홈트레이닝 장면, 건강하고 깨끗한 라이프스타일",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "홈트레이닝",
         "순간",
@@ -3185,7 +3185,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "햇빛 드는 창가에서 화분에 물을 주는 손, 초록 식물, 소박하고 따뜻한 일상",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "작은",
         "식물",
@@ -3213,7 +3213,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "조용한 밤 골목을 걷는 사람, 가로등과 긴 그림자, 차분한 도시 일상 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "산책",
         "감성",
@@ -3239,7 +3239,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "다이어리, 펜, 스티커가 가지런한 플랫레이, 크림색 배경, 계획적인 하루 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "노트",
         "정리",
@@ -3267,7 +3267,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "잔디밭 피크닉 매트 위 음식과 친구들, 따뜻한 햇살, 밝고 즐거운 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "친구들과",
         "피크닉",
@@ -3294,7 +3294,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "헤드폰을 끼고 창밖을 보는 사람, 따뜻한 방, 부드러운 노을빛",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "음악",
         "듣는",
@@ -3322,7 +3322,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "공원에서 반려견과 산책하는 사람, 초록 나무와 햇살, 행복한 일상 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "반려견",
         "산책",
@@ -3349,7 +3349,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "비 오는 창밖을 보며 노트북 작업하는 장면, 커피잔과 조용한 실내 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "오는",
         "창가",
@@ -3376,7 +3376,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "하얀 벽과 파란 지붕이 있는 산토리니 골목, 밝은 햇살, 푸른 바다 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "산토리니",
         "골목",
@@ -3402,7 +3402,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "이른 아침 교토 사찰 길, 붉은 문과 고요한 안개, 차분한 여행 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "교토",
         "사찰",
@@ -3429,7 +3429,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "뉴욕 거리의 택시와 사람들, 높은 빌딩, 생동감 있는 도시 여행 스냅",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "뉴욕",
         "거리",
@@ -3456,7 +3456,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "알프스 산맥을 달리는 빨간 기차, 초록 들판과 눈산, 맑은 여행 포스터",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스위스",
         "기차",
@@ -3483,7 +3483,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "제주 해안도로와 푸른 바다, 현무암과 바람, 청량한 국내 여행 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "제주",
         "해안도로",
@@ -3509,7 +3509,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "컬러풀한 양탄자와 향신료가 가득한 모로코 시장, 따뜻한 빛, 이국적인 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "모로코",
         "시장",
@@ -3535,7 +3535,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "파리 거리의 작은 카페 테라스, 커피잔과 사람들, 낭만적인 오후 여행 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "파리",
         "카페",
@@ -3562,7 +3562,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "야자수가 보이는 발리 리조트 수영장, 햇살과 물결, 휴양지 광고 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "발리",
         "리조트",
@@ -3589,7 +3589,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "눈밭 캠프 위로 펼쳐진 오로라, 작은 텐트 불빛, 차갑고 신비로운 여행 장면",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "북극",
         "오로라",
@@ -3616,7 +3616,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "아프리카 사파리의 일출, 기린 실루엣과 금빛 초원, 장엄한 여행 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "사파리",
         "일출",
@@ -3642,7 +3642,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "매끈한 전기차가 어두운 스튜디오에 서 있는 광고 컷, 파란 라이트, 고급스러운 반사",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미래",
         "전기차",
@@ -3669,7 +3669,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "낡은 차고 앞 빈티지 오토바이, 가죽 재킷과 따뜻한 석양빛, 레트로 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "빈티지",
         "오토바이",
@@ -3696,7 +3696,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "현대적인 고속열차가 플랫폼에 정차한 장면, 긴 원근감, 깨끗한 미래 교통 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "고속열차",
         "플랫폼",
@@ -3723,7 +3723,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "도시 고속도로를 달리는 스포츠카, 긴 빛 궤적, 속도감 있는 야간 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스포츠카",
         "야간",
@@ -3751,7 +3751,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "강변 도로 위 자전거와 배낭, 맑은 하늘, 자유로운 여행 라이프스타일",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "자전거",
         "여행길",
@@ -3778,7 +3778,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "도시 상공을 나는 배송 드론, 작은 택배 박스, 미래 물류 콘셉트 이미지",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "드론",
         "배송",
@@ -3806,7 +3806,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "광택 있는 클래식 자동차가 전시장에 놓인 장면, 따뜻한 조명, 고급 자동차 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "클래식",
         "자동차",
@@ -3834,7 +3834,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "거대한 우주선이 발사대에 서 있는 장면, 연기와 붉은 새벽빛, SF 다큐 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "우주선",
         "발사대",
@@ -3861,7 +3861,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "호숫가에 세워진 캠핑카와 의자, 저녁 노을, 여유로운 여행 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "캠핑카",
         "호수",
@@ -3889,7 +3889,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "유리와 금속으로 된 미래 지하철 내부, 파란 조명, 깨끗하고 조용한 공간",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미래",
         "지하철",
@@ -3917,7 +3917,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "강한 조명 아래 농구 선수가 점프슛하는 순간, 땀방울과 역동적 포즈, 스포츠 광고",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "농구",
         "점프슛",
@@ -3943,7 +3943,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "거대한 파도 위를 타는 서퍼, 물보라와 햇빛, 시원하고 역동적인 액션 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "서핑",
         "파도",
@@ -3970,7 +3970,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "새벽 트랙을 달리는 러너, 차가운 공기와 긴 그림자, 건강한 스포츠 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "러닝",
         "새벽",
@@ -3997,7 +3997,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "비 오는 축구 경기장, 공을 차는 선수의 순간, 물 튀김과 강한 조명",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "축구",
         "경기",
@@ -4024,7 +4024,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "햇살 드는 스튜디오에서 요가 균형 자세, 차분한 표정, 깨끗한 웰니스 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "요가",
         "균형",
@@ -4051,7 +4051,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "어두운 체육관에서 복싱 훈련하는 선수, 붉은 글러브, 고대비 액션 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "복싱",
         "훈련",
@@ -4077,7 +4077,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "도시 광장에서 점프하는 스케이트보더, 넓은 하늘과 속도감, 스트리트 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스케이트보드",
         "점프",
@@ -4103,7 +4103,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "산 정상에서 두 팔을 든 등산객, 구름 바다와 일출, 성취감 있는 풍경 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "등산",
         "정상",
@@ -4129,7 +4129,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "수영 선수가 출발대에서 뛰어드는 순간, 물방울과 푸른 수영장, 빠른 액션",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "수영장",
         "스타트",
@@ -4155,7 +4155,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "햇빛 강한 테니스 코트에서 라켓을 든 선수, 흰 의상, 깔끔한 스포츠 화보",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "테니스",
         "코트",
@@ -4182,7 +4182,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "노을빛이 커튼 사이로 들어오는 조용한 방, 작은 그림자, 포근하고 그리운 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "따뜻한",
         "노을",
@@ -4209,7 +4209,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "새벽의 푸른빛 창가, 혼자 앉은 인물 실루엣, 차분하고 생각 많은 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "푸른",
         "새벽",
@@ -4236,7 +4236,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "비가 흐르는 창문 옆 카페 자리, 따뜻한 커피와 흐린 도시, 감성적인 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "오는",
         "카페",
@@ -4263,7 +4263,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "보라색 안개 속 흐릿한 빛, 작은 인물 실루엣, 꿈같고 신비로운 무드 이미지",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "몽환적",
         "보라",
@@ -4291,7 +4291,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "햇빛이 강한 여름 오후의 빈 운동장, 긴 그림자, 어릴 적 기억 같은 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "여름",
         "오후",
@@ -4319,7 +4319,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "눈 내리는 밤거리의 작은 가게 불빛, 차갑고 따뜻한 대비, 영화적 감성",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "겨울",
         "불빛",
@@ -4346,7 +4346,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "넓은 미술관 홀에 홀로 선 사람, 흰 벽과 부드러운 조명, 조용한 사색 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "고요한",
         "미술관",
@@ -4373,7 +4373,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "흐린 하늘 아래 조용한 바닷가, 잔잔한 파도와 회색 모래, 쓸쓸하지만 아름다운 무드",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "흐린",
         "바닷가",
@@ -4400,7 +4400,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "달빛이 들어오는 침실, 흰 침구와 그림자, 조용하고 몽환적인 밤 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "달빛",
         "침실",
@@ -4427,7 +4427,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "오래된 필름 카메라로 찍은 듯한 거리 풍경, 따뜻한 색감, 작은 빛 번짐",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "필름",
         "감성",
@@ -4454,7 +4454,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "투명한 유리 구체들이 떠 있는 추상 이미지, 빛의 굴절과 부드러운 그림자, 깨끗한 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "유리",
         "구체",
@@ -4480,7 +4480,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "은색 액체 금속이 파도처럼 흐르는 추상 아트, 고급스러운 반사, 어두운 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "액체",
         "금속",
@@ -4507,7 +4507,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "다채로운 색종이가 겹쳐진 기하학 추상 구성, 선명한 색면, 깔끔한 그래픽",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "색종이",
         "기하학",
@@ -4533,7 +4533,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "어두운 공간에서 빛 입자가 폭발하듯 퍼지는 장면, 에너지와 움직임, 추상 디지털아트",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "입자",
         "폭발",
@@ -4559,7 +4559,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "1:1",
       "prompt": "파스텔 보라와 하늘색이 흐르는 부드러운 그라데이션 배경, 몽환적이고 깨끗한 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "부드러운",
         "그라데이션",
@@ -4585,7 +4585,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "접힌 종이 오브제가 만드는 추상 조형, 따뜻한 그림자, 미니멀 스튜디오 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "종이",
         "오브제",
@@ -4611,7 +4611,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "물속에서 퍼지는 컬러 물감 소용돌이, 부드러운 흐름, 선명한 추상 사진",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "물감",
         "소용돌이",
@@ -4637,7 +4637,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "매끈한 3D 추상 조각이 흰 공간에 놓인 장면, 부드러운 조명과 그림자",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "3D",
         "추상",
@@ -4663,7 +4663,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "흰 배경 위 검은 곡선들이 리듬감 있게 흐르는 미니멀 추상 그래픽",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "검은",
         "선의",
@@ -4690,7 +4690,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "별과 구름처럼 확장되는 프랙탈 패턴, 깊은 보라와 금빛, 신비로운 추상 아트",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "우주적",
         "프랙탈",
@@ -4716,7 +4716,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "흰 대리석 표면의 섬세한 회색 결, 고급스럽고 깨끗한 배경 텍스처",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "대리석",
         "텍스처",
@@ -4741,7 +4741,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "살짝 거친 아이보리 종이 질감, 은은한 그림자, 따뜻한 디자인 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "부드러운",
         "종이",
@@ -4768,7 +4768,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "어두운 공간 위 보라색 네온 그리드, 미래적이고 깔끔한 배경 이미지",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "네온",
         "그리드",
@@ -4794,7 +4794,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "9:16",
       "prompt": "따뜻한 원목 테이블의 자연스러운 나무결, 부드러운 빛, 제품 사진용 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "나무결",
         "배경",
@@ -4819,7 +4819,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "햇빛이 비친 수면의 물결 패턴, 파란색과 흰색 반짝임, 시원한 텍스처",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "물결",
         "패턴",
@@ -4844,7 +4844,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "3:2",
       "prompt": "미세한 얼룩과 거친 표면이 있는 회색 콘크리트 벽, 미니멀 산업 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "콘크리트",
         "배경",
@@ -4869,7 +4869,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "부드럽게 접힌 실크 천, 은은한 광택과 그림자, 럭셔리 제품 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "실크",
         "배경",
@@ -4894,7 +4894,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "깊은 남색 밤하늘과 작은 별들, 부드러운 은하수, 감성 배경화면",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "별빛",
         "밤하늘",
@@ -4920,7 +4920,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "1:1",
       "prompt": "연한 파스텔 컬러의 체크 패턴, 귀엽고 깔끔한 소셜 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "파스텔",
         "체크",
@@ -4946,7 +4946,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "따뜻한 색감의 필름 그레인 텍스처, 빈티지하고 자연스러운 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "그레인",
         "필름",
@@ -4972,7 +4972,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "넓은 여백과 하나의 추상 오브제가 있는 미니멀 전시 포스터, 세련된 구성, 텍스트 없음",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "미니멀",
         "전시",
@@ -4998,7 +4998,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "강렬한 조명과 군중 실루엣이 있는 음악 페스티벌 포스터 배경, 에너지 넘치는 색감",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "음악",
         "페스티벌",
@@ -5025,7 +5025,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "초록 잎과 깨끗한 지구를 상징하는 환경 캠페인 비주얼, 밝고 신뢰감 있는 디자인",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "환경",
         "캠페인",
@@ -5051,7 +5051,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "푸른 네온 라인과 데이터 입자가 흐르는 테크 컨퍼런스 키비주얼, 미래적인 그래픽",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "테크",
         "컨퍼런스",
@@ -5078,7 +5078,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "따뜻한 커피잔과 작은 꽃이 있는 카페 오픈 포스터용 이미지, 감성적이고 깔끔한 배경",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "카페",
         "오픈",
@@ -5104,7 +5104,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "한 인물이 도시 끝에 서 있는 영화 포스터 장면, 강한 역광과 극적인 구도",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "영화",
         "포스터",
@@ -5130,7 +5130,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "부드러운 피부 톤과 꽃잎, 깨끗한 색감의 뷰티 브랜드 캠페인 이미지",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "뷰티",
         "브랜드",
@@ -5156,7 +5156,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "16:9",
       "prompt": "둥근 캐릭터와 풍선이 있는 어린이 행사 포스터 배경, 밝고 안전한 색감",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "어린이",
         "행사",
@@ -5182,7 +5182,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "선수의 역동적 실루엣과 강한 빛줄기, 스포츠 이벤트 포스터용 이미지",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "스포츠",
         "이벤트",
@@ -5208,7 +5208,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "조용한 창가와 펼쳐진 책, 문학 책 표지에 어울리는 차분한 감성 이미지",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "표지",
         "콘셉트",
@@ -5234,7 +5234,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "4:5",
       "prompt": "라벤더, 흰 꽃, 유리컵, 부드러운 천이 있는 보라색 무드보드, 차분하고 깨끗한 색감",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "라벤더",
         "무드보드",
@@ -5259,7 +5259,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "4:5",
       "prompt": "흙색, 올리브, 베이지 소품을 모은 자연친화 무드보드, 따뜻하고 안정적인 분위기",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "어스톤",
         "팔레트",
@@ -5284,7 +5284,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "푸른 빛의 디지털 기기와 유리 오브제, 차갑고 미래적인 테크 무드보드",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "블루",
         "테크",
@@ -5310,7 +5310,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "9:16",
       "prompt": "핑크 립스틱, 꽃잎, 실크 천을 모은 뷰티 무드보드, 부드럽고 로맨틱한 색",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "핑크",
         "뷰티",
@@ -5336,7 +5336,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "3:2",
       "prompt": "검정, 흰색, 회색 오브제가 정돈된 모노톤 무드보드, 세련되고 미니멀한 느낌",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "모노톤",
         "디자인",
@@ -5363,7 +5363,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "입문",
       "ratio": "3:2",
       "prompt": "민트색 음료, 물결, 흰 모래를 모은 여름 무드보드, 시원하고 밝은 색감",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "여름",
         "민트",
@@ -5389,7 +5389,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "16:9",
       "prompt": "갈색 가죽, 낙엽, 따뜻한 니트가 있는 가을 무드보드, 깊고 포근한 색",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "가을",
         "브라운",
@@ -5415,7 +5415,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "고급",
       "ratio": "16:9",
       "prompt": "보라 네온, 검은 배경, 반짝이는 금속 오브제, 밤 도시 무드보드",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "네온",
         "나이트",
@@ -5441,7 +5441,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "1:1",
       "prompt": "파스텔 장난감과 둥근 블록, 밝은 배경, 귀엽고 부드러운 키즈 무드",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "키즈",
         "파스텔",
@@ -5467,7 +5467,7 @@ window.PROMPT_ENCYCLOPEDIA_DATA = {
       "level": "실전",
       "ratio": "4:5",
       "prompt": "골드 액세서리, 검은 대리석, 크림색 천이 있는 럭셔리 무드보드",
-      "negative": "텍스트, 워터마크, 로고, 저화질, 과한 노이즈, 부자연스러운 손가락 제외",
+      "negative": "",
       "tags": [
         "럭셔리",
         "골드",
